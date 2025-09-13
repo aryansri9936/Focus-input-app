@@ -1,0 +1,61 @@
+/* Make the whole page a flexbox container */
+body, html {
+  height: 100%;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #f3f4f6; /* light gray background */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Centered container */
+.container {
+  width: 350px;
+  text-align: center;
+  padding: 25px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Heading */
+h1 {
+  margin-bottom: 20px;
+  color: #1e3a8a;
+  font-size: 1.5rem;
+}
+
+/* Input field */
+.input-box {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  outline: none;
+  transition: background-color 0.2s ease;
+}
+
+/* Button styling */
+button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  background: #1e3a8a;
+  color: white;
+  cursor: pointer;
+  margin-top: 8px;
+  font-weight: bold;
+}
+
+button:hover {
+  background: #3b82f6;
+}
+
+/* Focused message */
+.message {
+  margin-top: 12px;
+  color: #16a34a;
+  font-weight: bold;
+}
